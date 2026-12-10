@@ -1,14 +1,14 @@
 {
-    "appId": "de.taberg.boden.rueckbau",
-    "packageName": "de.taberg.boden.rueckbau",
-    "channel": "all-in-one",
-    "minimumAndroidVersion": 24,
-    "version": "0.5.31",
-    "versionCode": 531,
-    "name": "bOden 0.5.31",
-    "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.31/b0den-Mobile-0.5.31.apk",
-    "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.31/b0den-Mobile-0.5.31.apk",
-    "sha256": "98b8211c9503f3e3b3a857d6d6df43afcf19c526439156ab0b02cb700cc33ecc",
-    "publishedAt": "2026-11-18T19:31:04.430Z",
-    "notes": "Update 0.1.261 / Mobile 0.5.31: Emlid-Flow-Integration (Teilen an b0den auf Android, automatische App-Erkennung & Schnellstart, Emlid-CSV/GeoJSON-Import inkl. Elevation/m NHN, umschaltbar zwischen „Koordinaten + Höhen“ und „Nur Höhen (m NHN)“, automatischer 32-Präfix für GeoDIN EPSG:4647 sowie Zuordnung von Namen wie RKS/DPH 1; auf dem Handy direkt im Bauvorhaben erreichbar)."
+  "appId": "de.taberg.boden.rueckbau",
+  "packageName": "de.taberg.boden.rueckbau",
+  "channel": "all-in-one",
+  "minimumAndroidVersion": 24,
+  "version": "0.5.32",
+  "versionCode": 532,
+  "name": "bOden 0.5.32",
+  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.32/b0den-Mobile-0.5.32.apk",
+  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.32/b0den-Mobile-0.5.32.apk",
+  "sha256": "356501dc2718708ad4c75bdaaa9504f609129238bbb0dc38df0751d7d7629fab",
+  "publishedAt": "2026-12-10T15:41:06.102Z",
+  "notes": "Update 0.1.262 / Mobile 0.5.32: GeoDIN-Export jetzt wahlweise im SEP1- (SSGKRZV1) oder SEP3-Standard (ABDBSEP3); +RAMME-Speicher-Race-Condition behoben (keine überschriebenen Rammsondierungen mehr) & Datenrettung direkt in den Einstellungen repariert; NIIMBOT-Seriendruck über 4 Etiketten stabilisiert (Android BLE & Windows seriell inkl. automatischer Wiederaufnahme); neuer Bereich „Projektdaten-Speicherort“ in den Einstellungen zum Durchsuchen, Öffnen im Explorer und direkten Wiederherstellen/Öffnen in bOden."
 }
