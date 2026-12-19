@@ -3,12 +3,12 @@
   "packageName": "de.taberg.boden.rueckbau",
   "channel": "all-in-one",
   "minimumAndroidVersion": 24,
-  "version": "0.5.35",
-  "versionCode": 535,
-  "name": "bOden 0.5.35",
-  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.35/b0den-Mobile-0.5.35.apk",
-  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.35/b0den-Mobile-0.5.35.apk",
-  "sha256": "3a826448c2ecc393f1827604d6fee8198ecb21da469796f5d05724b187c260d1",
-  "publishedAt": "2026-12-19T23:45:27.135Z",
-  "notes": "Android Update 0.5.35: Handschrift-Erkennung grundlegend repariert & beschleunigt — neu mit nativem Google ML Kit Digital Ink (de-DE) direkt auf Stylus-/Finger-Strichen (nach einmaligem Modell-Download komplett offline, <100 ms); Fallback auf gecachtes Tesseract.js mit workerBlobURL: false, absoluten URLs und harten Timeouts + AbortController, damit „ERKENNE …“ nie wieder hängen bleibt."
+  "version": "0.5.36",
+  "versionCode": 536,
+  "name": "bOden 0.5.36",
+  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.36/b0den-Mobile-0.5.36.apk",
+  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.36/b0den-Mobile-0.5.36.apk",
+  "sha256": "a499e3cc6d5d4c96c39e9918cf53679968f388096b5d0bb503e8cdda28c64b80",
+  "publishedAt": "2026-12-19T23:50:55.366Z",
+  "notes": "Android Hotfix 0.5.36: Absturz bei der Handschrifterkennung abgesichert — DigitalInkPlugin auf 1-Arg recognize(ink) (ohne RecognitionContext-Null-Risiko), bereinigte monotone Punkt-Zeitstempel, Main-Thread-Ausführung, Serialisierung gegen parallele ML-Kit-Aufrufe und try/catch (Throwable) in allen Callbacks umgestellt; zusätzlich automatischer Absturz-Schutzschalter (wechselt bei einem nativen Geräte-Fehler dauerhaft sicher auf offline Tesseract.js)."
 }
