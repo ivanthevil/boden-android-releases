@@ -3,12 +3,12 @@
   "packageName": "de.taberg.boden.rueckbau",
   "channel": "all-in-one",
   "minimumAndroidVersion": 24,
-  "version": "0.5.32",
-  "versionCode": 532,
-  "name": "bOden 0.5.32",
-  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.32/b0den-Mobile-0.5.32.apk",
-  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.32/b0den-Mobile-0.5.32.apk",
-  "sha256": "356501dc2718708ad4c75bdaaa9504f609129238bbb0dc38df0751d7d7629fab",
-  "publishedAt": "2026-12-10T15:41:06.102Z",
-  "notes": "Update 0.1.262 / Mobile 0.5.32: GeoDIN-Export jetzt wahlweise im SEP1- (SSGKRZV1) oder SEP3-Standard (ABDBSEP3); +RAMME-Speicher-Race-Condition behoben (keine überschriebenen Rammsondierungen mehr) & Datenrettung direkt in den Einstellungen repariert; NIIMBOT-Seriendruck über 4 Etiketten stabilisiert (Android BLE & Windows seriell inkl. automatischer Wiederaufnahme); neuer Bereich „Projektdaten-Speicherort“ in den Einstellungen zum Durchsuchen, Öffnen im Explorer und direkten Wiederherstellen/Öffnen in bOden."
+  "version": "0.5.33",
+  "versionCode": 533,
+  "name": "bOden 0.5.33",
+  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.33/b0den-Mobile-0.5.33.apk",
+  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.33/b0den-Mobile-0.5.33.apk",
+  "sha256": "a74fb05a8c83cda31995f990691f8789b98177b2934e4d72833049ce8e902266",
+  "publishedAt": "2026-12-19T23:36:25.926Z",
+  "notes": "Update 0.1.263 / Mobile 0.5.33: Neue Funktion ETIKETTEN unter FELD (freie Etiketten-Projekte speichern, wiederverwenden und einzeln oder gesammelt per COM-Port/Bluetooth/PDF drucken); rechtes +/- Menü für TABERG-Logo (oder eigenes Logo), Projektnummer (mit bOden-Projektauswahl), Punktname (gefiltert nach Projekt), Datum, Tiefe (Scroller & Numpad inkl. Bereich/ET), automatische Nummerierung ab Startwert und speicherbare Beschreibungs-Vorauswahl; vergrößertes Auto-Layout (Projektnummer + Nr.-Kästchen in einer Zeile, bündige Projekt:/Punkt:/Tiefe:-Spalte); Tablet-Stylus-Handschrift-zu-Text in jedem Feld außer Logo (Windows: offline Microsoft-Handschrifterkennung - Deutsch; Android: lokaler OCR-Fallback)."
 }
