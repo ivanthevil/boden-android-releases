@@ -3,12 +3,12 @@
   "packageName": "de.taberg.boden.rueckbau",
   "channel": "all-in-one",
   "minimumAndroidVersion": 24,
-  "version": "0.5.34",
-  "versionCode": 534,
-  "name": "bOden 0.5.34",
-  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.34/b0den-Mobile-0.5.34.apk",
-  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.34/b0den-Mobile-0.5.34.apk",
-  "sha256": "8be8c328e634628c742aea860090dbd30b44971135728242d2ea63333cab78be",
-  "publishedAt": "2026-12-19T23:40:02.594Z",
-  "notes": "Android Hotfix 0.5.34: Absturz / weißer Bildschirm beim Öffnen von ETIKETTEN behoben (fehlender useCallback-Import in schichtenverzeichnis.jsx); Kopfzeile zeigt jetzt „Etiketten“ und hält den Tab „Feld“ aktiv."
+  "version": "0.5.35",
+  "versionCode": 535,
+  "name": "bOden 0.5.35",
+  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.35/b0den-Mobile-0.5.35.apk",
+  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.35/b0den-Mobile-0.5.35.apk",
+  "sha256": "3a826448c2ecc393f1827604d6fee8198ecb21da469796f5d05724b187c260d1",
+  "publishedAt": "2026-12-19T23:45:27.135Z",
+  "notes": "Android Update 0.5.35: Handschrift-Erkennung grundlegend repariert & beschleunigt — neu mit nativem Google ML Kit Digital Ink (de-DE) direkt auf Stylus-/Finger-Strichen (nach einmaligem Modell-Download komplett offline, <100 ms); Fallback auf gecachtes Tesseract.js mit workerBlobURL: false, absoluten URLs und harten Timeouts + AbortController, damit „ERKENNE …“ nie wieder hängen bleibt."
 }
