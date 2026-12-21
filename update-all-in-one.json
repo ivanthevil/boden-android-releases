@@ -3,12 +3,12 @@
   "packageName": "de.taberg.boden.rueckbau",
   "channel": "all-in-one",
   "minimumAndroidVersion": 24,
-  "version": "0.5.36",
-  "versionCode": 536,
-  "name": "bOden 0.5.36",
-  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.36/b0den-Mobile-0.5.36.apk",
-  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.36/b0den-Mobile-0.5.36.apk",
-  "sha256": "a499e3cc6d5d4c96c39e9918cf53679968f388096b5d0bb503e8cdda28c64b80",
-  "publishedAt": "2026-12-19T23:50:55.366Z",
-  "notes": "Android Hotfix 0.5.36: Absturz bei der Handschrifterkennung abgesichert — DigitalInkPlugin auf 1-Arg recognize(ink) (ohne RecognitionContext-Null-Risiko), bereinigte monotone Punkt-Zeitstempel, Main-Thread-Ausführung, Serialisierung gegen parallele ML-Kit-Aufrufe und try/catch (Throwable) in allen Callbacks umgestellt; zusätzlich automatischer Absturz-Schutzschalter (wechselt bei einem nativen Geräte-Fehler dauerhaft sicher auf offline Tesseract.js)."
+  "version": "0.5.37",
+  "versionCode": 537,
+  "name": "bOden 0.5.37",
+  "url": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.37/b0den-Mobile-0.5.37.apk",
+  "apkUrl": "https://github.com/ivanthevil/boden-android-releases/releases/download/v0.5.37/b0den-Mobile-0.5.37.apk",
+  "sha256": "76a7b6a30ce70d58d130cebe04bc1b45a6875d7029b0f93551def8dad6e74149",
+  "publishedAt": "2026-12-21T09:41:00.137Z",
+  "notes": "Update 0.1.264 / Mobile 0.5.37: Neuer Schalter DOPPELETIKETT (2× / AUS 1×) in der Proben-Etikettenvorschau und unter FELD → ETIKETTEN (für Einzel- und Seriendruck sowie PDF, gespeichert in den Etiketten-Einstellungen); Handschrift-Erkennung inkl. Timeout-/Abbruch-Schutz (AbortController) und Android-Absicherung."
 }
